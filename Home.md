@@ -29,11 +29,11 @@ Split files into smaller chunks (64MB) and Rejoin them.
 
 ## Permissions
 
-The app requires storage access permission in order to read/write files
+The app requires storage access permission in order to read/write files.
 
 ## Theme
 
-The app uses the theme specified by the system (light/dark)
+The app uses the theme specified by the system. (light/dark)
 
 ## FAQ
 
@@ -47,3 +47,17 @@ It is recommended to use the default android file explorer and select the file f
 
 #### Can I open a file to split using the app?
 Yes! You can open a file from your file explorer using the app and it will be selected for splitting automatically.
+
+#### Why does the progress bar change color? / What does the progress bar colors mean?
+The progress bar color denotes what operation is currently going on, green means joining, pink means splitting.
+
+#### How do I change the theme of the app? (light mode / dark mode)
+The app uses the system theme. Change your system theme to light mode or dark mode to change the app theme.
+<img src="img/faq_light.png" width="200" style="padding: 20" />
+<img src="img/start.png" width="200" style="padding: 20" />
+
+#### Is this app made by whatsapp?
+No. This app is made by an individual programmer and is not affiliated with WhatsApp in any way whatsoever.
+
+#### How can I improve the app?
+This project is open source and you can contribute to it by creating a pull request in the github repo.

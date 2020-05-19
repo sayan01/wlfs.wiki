@@ -54,8 +54,8 @@ The progress bar color denotes what operation is currently going on, green means
 #### How do I change the theme of the app? (light mode / dark mode)
 The app uses the system theme. Change your system theme to light mode or dark mode to change the app theme.
 
-<img src="img/faq_light.png" width="200" style="padding: 20" />
-<img src="img/start.png" width="200" style="padding: 20" />
+<img src="img/faq_light.png" width="200" style="margin: 20" />
+<img src="img/start.png" width="200" style="margin: 20" />
 
 #### Is this app made by whatsapp?
 No. This app is made by an individual programmer and is not affiliated with WhatsApp in any way whatsoever.

@@ -45,7 +45,7 @@ After pressing `browse` and opening the default file manager, tap on the three d
 #### I am unable to open files with my file explorer
 It is recommended to use the default android file explorer and select the file from internal/external storage.
 
-#### Can I open a file to split using the app?
+#### Can I open a file to split using the app from my file explorer?
 Yes! You can open a file from your file explorer using the app and it will be selected for splitting automatically.
 
 #### Why does the progress bar change color? / What does the progress bar colors mean?
